@@ -1,6 +1,132 @@
 [
   {
     "game": "PTCG",
+    "name": "Rare Candy Club Showdown #55 DELTA REIGN LEGAL",
+    "date": "2026-12-11T01:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b0ef167e0b5cca158bc19f1",
+    "players": 218,
+    "organizerId": 2518
+  },
+  {
+    "game": "PTCG",
+    "name": "🪎Vault Of Games | 🌙 NOT SO Midnight Madness #29",
+    "date": "2026-12-07T03:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b16057213afd1a674545c6c",
+    "players": 56,
+    "organizerId": 2226
+  },
+  {
+    "game": "VGC",
+    "name": "Sketch Academy Sunday Regulation M-D Tournament",
+    "date": "2026-12-07T02:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b0d27f1e0b5cca158bc099a",
+    "players": 69,
+    "organizerId": 1651
+  },
+  {
+    "game": "VGC",
+    "name": "🍬 CARAMELO RARO #8 - Prize Shiny Latios ✨",
+    "date": "2026-12-07T01:00:00.000Z",
+    "format": "M-C",
+    "id": "6b119779ada8eea1c94d8287",
+    "players": 36,
+    "organizerId": 2842
+  },
+  {
+    "game": "PTCG",
+    "name": "The Wild Area TCGL Expanded #2",
+    "date": "2026-12-06T21:05:00.000Z",
+    "format": "EXPANDED",
+    "id": "6b1371e77af758ea4ced0878",
+    "players": 32,
+    "organizerId": 505
+  },
+  {
+    "game": "POCKET",
+    "name": "❄️ TBC × ØM# | The AfterMads: Allinvitational🔥",
+    "date": "2026-12-06T20:10:00.000Z",
+    "format": null,
+    "id": "6b14362b75e96b8a5f61fef9",
+    "players": 43,
+    "organizerId": 2461
+  },
+  {
+    "game": "DCG",
+    "name": "Eagle's Nest S11W10.9 Alysion BD4 Locals",
+    "date": "2026-12-06T20:00:00.000Z",
+    "format": null,
+    "id": "6b09ea00e0b5cca158bbee1f",
+    "players": 42,
+    "organizerId": 452
+  },
+  {
+    "game": "PTCG",
+    "name": "Monster Collectibles After Hours season 2 #7",
+    "date": "2026-12-06T18:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b14a0e27af758ea4ced1456",
+    "players": 132,
+    "organizerId": 2610
+  },
+  {
+    "game": "VGC",
+    "name": "VGC Trainer School; champions M/D #1",
+    "date": "2026-12-06T16:00:00.000Z",
+    "format": "M-C",
+    "id": "6b0cca30ada8eea1c94d5c1d",
+    "players": 57,
+    "organizerId": 672
+  },
+  {
+    "game": "VGC",
+    "name": "Sunday Showdown #8",
+    "date": "2026-12-06T13:30:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b0d71a9ada8eea1c94d5fa8",
+    "players": 60,
+    "organizerId": 2416
+  },
+  {
+    "game": "VGC",
+    "name": "ValkrixVGC Champions League #12 |Shiny Heatran|",
+    "date": "2026-12-06T13:00:00.000Z",
+    "format": "M-C",
+    "id": "6b0cc4d0e0b5cca158bc0701",
+    "players": 63,
+    "organizerId": 2778
+  },
+  {
+    "game": "PTCG",
+    "name": "SEASAC League Challenge #51 (SEASON 6) [50 CODES]",
+    "date": "2026-12-06T11:30:00.000Z",
+    "format": "STANDARD",
+    "id": "6b0f0c87ada8eea1c94d6eba",
+    "players": 93,
+    "organizerId": 2623
+  },
+  {
+    "game": "VGC",
+    "name": "Outlanders: Encampment #2 M-D KICKOFF",
+    "date": "2026-12-06T11:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b0e33fbe0b5cca158bc166e",
+    "players": 50,
+    "organizerId": 2841
+  },
+  {
+    "game": "PTCG",
+    "name": "OCE Sunday Scrims 2",
+    "date": "2026-12-06T08:30:00.000Z",
+    "format": "STANDARD",
+    "id": "6b0d4e73e0b5cca158bc09ef",
+    "players": 42,
+    "organizerId": 1611
+  },
+  {
+    "game": "PTCG",
     "name": "🪎Vault Of Games #14 🪙|REGIONAL FORMAT🏆|WEEKLY",
     "date": "2026-12-06T02:00:00.000Z",
     "format": "STANDARD",
@@ -9,13 +135,31 @@
     "organizerId": 2226
   },
   {
+    "game": "PTCG",
+    "name": "OTS Pokemon TCG Live Arena #4",
+    "date": "2026-12-05T23:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b0ebdd0ada8eea1c94d6d06",
+    "players": 94,
+    "organizerId": 30
+  },
+  {
+    "game": "VGC",
+    "name": "[$80] Donuts Grand Championship Qualifier #1",
+    "date": "2026-12-05T23:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b020ccde0b5cca158bbacdc",
+    "players": 152,
+    "organizerId": 2859
+  },
+  {
     "game": "POCKET",
-    "name": "The TCGP Arena #12| Prizing £50",
-    "date": "2026-12-05T17:00:00.000Z",
+    "name": "Icetea hometown pocket 30$",
+    "date": "2026-12-05T22:35:00.000Z",
     "format": null,
-    "id": "6b0dc7aae0b5cca158bc0ec0",
-    "players": 104,
-    "organizerId": 2320
+    "id": "6b1348b5ada8eea1c94d948c",
+    "players": 68,
+    "organizerId": 2499
   },
   {
     "game": "VGC",
@@ -25,6 +169,15 @@
     "id": "6b00b52ee0b5cca158bb9f46",
     "players": 33,
     "organizerId": 2513
+  },
+  {
+    "game": "POCKET",
+    "name": "The TCGP Arena #12| Prizing £50",
+    "date": "2026-12-05T17:00:00.000Z",
+    "format": null,
+    "id": "6b0dc7aae0b5cca158bc0ec0",
+    "players": 104,
+    "organizerId": 2320
   },
   {
     "game": "VGC",
@@ -45,6 +198,15 @@
     "organizerId": 13
   },
   {
+    "game": "VGC",
+    "name": "⚔️Torre Lotta Cup #5⚔️ 🏆50€ Amazon Gift Cards🏆",
+    "date": "2026-12-05T13:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b075278ada8eea1c94d2a21",
+    "players": 138,
+    "organizerId": 2815
+  },
+  {
     "game": "PTCG",
     "name": "SEASAC League Challenge #50 (SEASON 6) [50 CODES]",
     "date": "2026-12-05T11:30:00.000Z",
@@ -52,6 +214,15 @@
     "id": "6b0f08bcada8eea1c94d6e75",
     "players": 85,
     "organizerId": 2623
+  },
+  {
+    "game": "VGC",
+    "name": "🏰Fort Tournaments🏰REGULATION M-D $20+ SHINY",
+    "date": "2026-12-05T10:00:00.000Z",
+    "format": "",
+    "id": "6b0c21f5e0b5cca158bc0217",
+    "players": 62,
+    "organizerId": 2811
   },
   {
     "game": "VGC",
@@ -207,15 +378,6 @@
     "organizerId": 2461
   },
   {
-    "game": "DCG",
-    "name": "Eagle's Nest S11W10.5 Alysion BD4 Locals",
-    "date": "2026-12-04T01:00:00.000Z",
-    "format": null,
-    "id": "6b07d397e0b5cca158bbdce6",
-    "players": 86,
-    "organizerId": 452
-  },
-  {
     "game": "PTCG",
     "name": "Rare Candy Club Blitz #13 DELTA REIGN LEGAL",
     "date": "2026-12-04T01:00:00.000Z",
@@ -223,6 +385,15 @@
     "id": "6b08e46eada8eea1c94d3900",
     "players": 112,
     "organizerId": 2518
+  },
+  {
+    "game": "DCG",
+    "name": "Eagle's Nest S11W10.5 Alysion BD4 Locals",
+    "date": "2026-12-04T01:00:00.000Z",
+    "format": null,
+    "id": "6b07d397e0b5cca158bbdce6",
+    "players": 86,
+    "organizerId": 452
   },
   {
     "game": "VGC",
@@ -369,15 +540,6 @@
     "organizerId": 1468
   },
   {
-    "game": "OP",
-    "name": "[OP18] ChinoizeCup #144 WEDNESDAY",
-    "date": "2026-12-02T19:00:00.000Z",
-    "format": null,
-    "id": "6b0712a8e0b5cca158bbd347",
-    "players": 64,
-    "organizerId": 2339
-  },
-  {
     "game": "PTCG",
     "name": "Amyverse PTCG Live Weekly #24 💛 Cash Prize!",
     "date": "2026-12-02T19:00:00.000Z",
@@ -385,6 +547,15 @@
     "id": "6b078444e0b5cca158bbdada",
     "players": 139,
     "organizerId": 2679
+  },
+  {
+    "game": "OP",
+    "name": "[OP18] ChinoizeCup #144 WEDNESDAY",
+    "date": "2026-12-02T19:00:00.000Z",
+    "format": null,
+    "id": "6b0712a8e0b5cca158bbd347",
+    "players": 64,
+    "organizerId": 2339
   },
   {
     "game": "VGC",
@@ -1044,15 +1215,6 @@
     "organizerId": 30
   },
   {
-    "game": "PTCG",
-    "name": "Rare Candy Club Blitz #12 DELTA REIGN LEGAL",
-    "date": "2026-11-26T01:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b001963ada8eea1c94ce94c",
-    "players": 101,
-    "organizerId": 2518
-  },
-  {
     "game": "VGC",
     "name": "Off Meta Fight Club #12",
     "date": "2026-11-26T01:00:00.000Z",
@@ -1060,6 +1222,15 @@
     "id": "6affb0bd9c256f7bbd24067e",
     "players": 58,
     "organizerId": 2805
+  },
+  {
+    "game": "PTCG",
+    "name": "Rare Candy Club Blitz #12 DELTA REIGN LEGAL",
+    "date": "2026-11-26T01:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b001963ada8eea1c94ce94c",
+    "players": 101,
+    "organizerId": 2518
   },
   {
     "game": "PTCG",
@@ -1089,15 +1260,6 @@
     "organizerId": 1468
   },
   {
-    "game": "VGC",
-    "name": "🍋Sitrus-Series🍋|Champions-MC|#84",
-    "date": "2026-11-25T23:00:00.000Z",
-    "format": "M-C",
-    "id": "6af5b1c900d53a11f5b91f07",
-    "players": 89,
-    "organizerId": 1468
-  },
-  {
     "game": "PTCG",
     "name": "ASRcristiano # 208 -Last before Stuttgart!",
     "date": "2026-11-25T20:00:00.000Z",
@@ -1107,15 +1269,6 @@
     "organizerId": 1778
   },
   {
-    "game": "PTCG",
-    "name": "Amyverse PTCG Live Weekly #23 💛 Cash Prize!",
-    "date": "2026-11-25T19:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6afe5a3b2b9e244e6cee5378",
-    "players": 135,
-    "organizerId": 2679
-  },
-  {
     "game": "OP",
     "name": "[OP18] ChinoizeCup #141 WEDNESDAY",
     "date": "2026-11-25T19:00:00.000Z",
@@ -1123,6 +1276,15 @@
     "id": "6afdc376b2fccaf0272d582d",
     "players": 78,
     "organizerId": 2339
+  },
+  {
+    "game": "PTCG",
+    "name": "Amyverse PTCG Live Weekly #23 💛 Cash Prize!",
+    "date": "2026-11-25T19:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6afe5a3b2b9e244e6cee5378",
+    "players": 135,
+    "organizerId": 2679
   },
   {
     "game": "VGC",
@@ -1224,15 +1386,6 @@
     "organizerId": 30
   },
   {
-    "game": "POCKET",
-    "name": "Exclusive Format #8 - Delulu Delibird ($20 USD)",
-    "date": "2026-11-24T19:00:00.000Z",
-    "format": "CUSTOM",
-    "id": "6b03178ce0b5cca158bbb43c",
-    "players": 69,
-    "organizerId": 2542
-  },
-  {
     "game": "OP",
     "name": "[OP18] ChinoizeCup #140 TUESDAY",
     "date": "2026-11-24T19:00:00.000Z",
@@ -1240,6 +1393,15 @@
     "id": "6afdc263b2fccaf0272d5827",
     "players": 71,
     "organizerId": 2339
+  },
+  {
+    "game": "POCKET",
+    "name": "Exclusive Format #8 - Delulu Delibird ($20 USD)",
+    "date": "2026-11-24T19:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b03178ce0b5cca158bbb43c",
+    "players": 69,
+    "organizerId": 2542
   },
   {
     "game": "PTCG",
@@ -1332,15 +1494,6 @@
     "organizerId": 1437
   },
   {
-    "game": "PTCG",
-    "name": "Sunny's Weekly #283 Alien Durant Farm",
-    "date": "2026-11-23T23:05:00.000Z",
-    "format": "STANDARD",
-    "id": "6afb6232b2fccaf0272d4289",
-    "players": 192,
-    "organizerId": 145
-  },
-  {
     "game": "VGC",
     "name": "Intimidators Champions Challenge #56 REG M-C",
     "date": "2026-11-23T23:05:00.000Z",
@@ -1348,6 +1501,15 @@
     "id": "6b042840e0b5cca158bbba23",
     "players": 33,
     "organizerId": 2823
+  },
+  {
+    "game": "PTCG",
+    "name": "Sunny's Weekly #283 Alien Durant Farm",
+    "date": "2026-11-23T23:05:00.000Z",
+    "format": "STANDARD",
+    "id": "6afb6232b2fccaf0272d4289",
+    "players": 192,
+    "organizerId": 145
   },
   {
     "game": "VGC",
@@ -1377,6 +1539,15 @@
     "organizerId": 2592
   },
   {
+    "game": "VGC",
+    "name": "Amyverse VGC Champions Arena #20 ❤️ Cash Prize!",
+    "date": "2026-11-23T19:00:00.000Z",
+    "format": "M-C",
+    "id": "6afba7bfb2fccaf0272d46ea",
+    "players": 70,
+    "organizerId": 2679
+  },
+  {
     "game": "OP",
     "name": "[OP18] ChinoizeCup #139 MONDAY",
     "date": "2026-11-23T19:00:00.000Z",
@@ -1393,15 +1564,6 @@
     "id": "6b039352ada8eea1c94d0856",
     "players": 123,
     "organizerId": 36
-  },
-  {
-    "game": "VGC",
-    "name": "Amyverse VGC Champions Arena #20 ❤️ Cash Prize!",
-    "date": "2026-11-23T19:00:00.000Z",
-    "format": "M-C",
-    "id": "6afba7bfb2fccaf0272d46ea",
-    "players": 70,
-    "organizerId": 2679
   },
   {
     "game": "PTCG",
@@ -1456,77 +1618,5 @@
     "id": "6afdf0fe2b9e244e6cee4e26",
     "players": 244,
     "organizerId": 2518
-  },
-  {
-    "game": "VGC",
-    "name": "Runback Series #6 - Reg I $100 to 1st place",
-    "date": "2026-11-22T22:00:00.000Z",
-    "format": "SVI",
-    "id": "6af372b500d53a11f5b90882",
-    "players": 60,
-    "organizerId": 1704
-  },
-  {
-    "game": "VGC",
-    "name": "VGC Trainer School; champions M/C #8",
-    "date": "2026-11-22T16:00:00.000Z",
-    "format": "M-C",
-    "id": "6aff4fee2b9e244e6cee5927",
-    "players": 34,
-    "organizerId": 672
-  },
-  {
-    "game": "POCKET",
-    "name": "OTS Pokemon TCG Pocket Arena Pop Up | Standard",
-    "date": "2026-11-22T13:05:00.000Z",
-    "format": null,
-    "id": "6b022ef9e0b5cca158bbad76",
-    "players": 35,
-    "organizerId": 30
-  },
-  {
-    "game": "VGC",
-    "name": "VGC Gemeinde Stuttgart Prep 🇩🇪",
-    "date": "2026-11-22T13:00:00.000Z",
-    "format": "M-C",
-    "id": "6ab2b78bf127b1b52c27fa42",
-    "players": 77,
-    "organizerId": 730
-  },
-  {
-    "game": "PTCG",
-    "name": "SEASAC League Challenge #37 (SEASON 6) [50 CODES]",
-    "date": "2026-11-22T11:30:00.000Z",
-    "format": "STANDARD",
-    "id": "6b0100bdada8eea1c94cf2a1",
-    "players": 101,
-    "organizerId": 2623
-  },
-  {
-    "game": "VGC",
-    "name": "Meta Breaker League(by BV)",
-    "date": "2026-11-22T11:30:00.000Z",
-    "format": "M-C",
-    "id": "6affab079c256f7bbd240677",
-    "players": 41,
-    "organizerId": 2710
-  },
-  {
-    "game": "POCKET",
-    "name": "⭐Nuggie's POG DDs Tourney #21! 1st $20 + Serena⭐",
-    "date": "2026-11-22T08:30:00.000Z",
-    "format": null,
-    "id": "6afe4a979c256f7bbd23fcf4",
-    "players": 117,
-    "organizerId": 1913
-  },
-  {
-    "game": "PTCG",
-    "name": "🪎Vault Of Games #12 🪙|REGIONAL FORMAT🏆|WEEKLY📅",
-    "date": "2026-11-22T02:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b01b324e0b5cca158bba7f7",
-    "players": 181,
-    "organizerId": 2226
   }
 ]
