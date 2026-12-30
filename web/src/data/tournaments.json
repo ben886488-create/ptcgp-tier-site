@@ -1,5 +1,158 @@
 [
   {
+    "game": "VGC",
+    "name": "IV Clash - $$$ for Indonesian participant",
+    "date": "2026-12-30T03:00:00.000Z",
+    "format": "M-D",
+    "id": "6b2eb3d005a20e299439a7bb",
+    "players": 37,
+    "organizerId": 632
+  },
+  {
+    "game": "PTCG",
+    "name": "🪎Vault Of Games | 🌙 NOT SO Midnight Madness #36",
+    "date": "2026-12-30T03:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b341cbe1778cf2281e86700",
+    "players": 113,
+    "organizerId": 2226
+  },
+  {
+    "game": "PTCG",
+    "name": "Torneo Relámpago ⚡ #102 PTCG Live (25 CODES)",
+    "date": "2026-12-30T01:30:00.000Z",
+    "format": "STANDARD",
+    "id": "6b045c8ce0b5cca158bbbb83",
+    "players": 109,
+    "organizerId": 2512
+  },
+  {
+    "game": "POCKET",
+    "name": "The Breakfast Club Evening Bash",
+    "date": "2026-12-30T01:00:00.000Z",
+    "format": null,
+    "id": "6b340a5a1778cf2281e864e0",
+    "players": 52,
+    "organizerId": 2461
+  },
+  {
+    "game": "VGC",
+    "name": "Tuesday Throwdowns #7",
+    "date": "2026-12-30T00:30:00.000Z",
+    "format": "M-D",
+    "id": "6b2edc2805a20e299439a983",
+    "players": 68,
+    "organizerId": 2251
+  },
+  {
+    "game": "PTCG",
+    "name": "Fifth day of Xmas (£100) BRS-TEF",
+    "date": "2026-12-29T20:00:00.000Z",
+    "format": "EXPANDED",
+    "id": "6b305ca61778cf2281e83c50",
+    "players": 89,
+    "organizerId": 2203
+  },
+  {
+    "game": "PTCG",
+    "name": "Le tournoi des Fiaros - 29.12.2026",
+    "date": "2026-12-29T19:45:00.000Z",
+    "format": "STANDARD",
+    "id": "6b253320d5f70d6bd1a1b2a8",
+    "players": 64,
+    "organizerId": 46
+  },
+  {
+    "game": "PTCG",
+    "name": "👑THE LAST CROWN OF THE YEAR👑 (50€ winner)",
+    "date": "2026-12-29T19:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b324e6005a20e299439cd48",
+    "players": 468,
+    "organizerId": 2698
+  },
+  {
+    "game": "OP",
+    "name": "[OP18] ChinoizeCup #155 TUESDAY",
+    "date": "2026-12-29T19:00:00.000Z",
+    "format": null,
+    "id": "6b2bbe7a5f0cd3586df61d45",
+    "players": 81,
+    "organizerId": 2339
+  },
+  {
+    "game": "VGC",
+    "name": "Frosty Cup | VGC-Tournament | NO REG M-D!!!",
+    "date": "2026-12-29T18:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6ae5c6ff0d00101b48bf3255",
+    "players": 36,
+    "organizerId": 1832
+  },
+  {
+    "game": "PTCG",
+    "name": "Amyverse Bulk Box Battles #14 🧡 Cash Prize!",
+    "date": "2026-12-29T18:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b2b01fd5f0cd3586df61783",
+    "players": 48,
+    "organizerId": 2679
+  },
+  {
+    "game": "VGC",
+    "name": "Beaniest Battle #10 VGC M-D 4xShiny Prizes",
+    "date": "2026-12-29T18:00:00.000Z",
+    "format": "M-D",
+    "id": "6b2b0043ef9304f9b97abdcc",
+    "players": 79,
+    "organizerId": 808
+  },
+  {
+    "game": "POCKET",
+    "name": "The Breakfast Club Daily #15-FA+",
+    "date": "2026-12-29T17:20:00.000Z",
+    "format": null,
+    "id": "6b33235a1778cf2281e85cdc",
+    "players": 113,
+    "organizerId": 2461
+  },
+  {
+    "game": "VGC",
+    "name": "VGC UmbreNews 29.12.2026 #46 - Champion",
+    "date": "2026-12-29T16:30:00.000Z",
+    "format": "M-D",
+    "id": "6b2af0d1ef9304f9b97abd31",
+    "players": 46,
+    "organizerId": 2471
+  },
+  {
+    "game": "POCKET",
+    "name": "DR KELP’S CHUM BUCKET POP UP",
+    "date": "2026-12-29T14:50:00.000Z",
+    "format": null,
+    "id": "6b3315ba05a20e299439dbb9",
+    "players": 74,
+    "organizerId": 2461
+  },
+  {
+    "game": "PTCG",
+    "name": "SEASAC League Challenge #17 (SEASON 7) [50 CODES]",
+    "date": "2026-12-29T11:30:00.000Z",
+    "format": "STANDARD",
+    "id": "6b2f380605a20e299439ac47",
+    "players": 155,
+    "organizerId": 2623
+  },
+  {
+    "game": "POCKET",
+    "name": "Xastur’s Dead B4 Breakfast 😵🥞 ☠️ Win Any FA+",
+    "date": "2026-12-29T11:15:00.000Z",
+    "format": null,
+    "id": "6b3350e305a20e299439df16",
+    "players": 60,
+    "organizerId": 2461
+  },
+  {
     "game": "PTCG",
     "name": "CHALLENGE OF DOOM! THE GIFT!",
     "date": "2026-12-29T04:15:00.000Z",
@@ -25,6 +178,15 @@
     "id": "6b0de803e0b5cca158bc1125",
     "players": 86,
     "organizerId": 2152
+  },
+  {
+    "game": "POCKET",
+    "name": "The Breakfast Club Nightly-FA",
+    "date": "2026-12-29T01:30:00.000Z",
+    "format": null,
+    "id": "6b32ae6e1778cf2281e8552d",
+    "players": 73,
+    "organizerId": 2461
   },
   {
     "game": "PTCG",
@@ -63,15 +225,6 @@
     "organizerId": 2592
   },
   {
-    "game": "POCKET",
-    "name": "Underground Pocket Charity Tourney | 1st Place FA",
-    "date": "2026-12-28T19:00:00.000Z",
-    "format": null,
-    "id": "6b09a3f8ada8eea1c94d3e61",
-    "players": 69,
-    "organizerId": 30
-  },
-  {
     "game": "PTCG",
     "name": "Pumpkaweekly",
     "date": "2026-12-28T19:00:00.000Z",
@@ -81,13 +234,22 @@
     "organizerId": 36
   },
   {
-    "game": "OP",
-    "name": "[OP18] ChinoizeCup #154 MONDAY",
+    "game": "POCKET",
+    "name": "Underground Pocket Charity Tourney | 1st Place FA",
     "date": "2026-12-28T19:00:00.000Z",
     "format": null,
-    "id": "6b2bbdc1ef9304f9b97ac3bb",
-    "players": 87,
-    "organizerId": 2339
+    "id": "6b09a3f8ada8eea1c94d3e61",
+    "players": 69,
+    "organizerId": 30
+  },
+  {
+    "game": "VGC",
+    "name": "Amyverse VGC Champions Arena #25 ❤️ Cash Prize!",
+    "date": "2026-12-28T19:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b29f478ef9304f9b97ab41c",
+    "players": 95,
+    "organizerId": 2679
   },
   {
     "game": "PTCG",
@@ -97,6 +259,15 @@
     "id": "6b305b6305a20e299439bb15",
     "players": 69,
     "organizerId": 2203
+  },
+  {
+    "game": "OP",
+    "name": "[OP18] ChinoizeCup #154 MONDAY",
+    "date": "2026-12-28T19:00:00.000Z",
+    "format": null,
+    "id": "6b2bbdc1ef9304f9b97ac3bb",
+    "players": 87,
+    "organizerId": 2339
   },
   {
     "game": "VGC",
@@ -657,15 +828,6 @@
     "organizerId": 2703
   },
   {
-    "game": "PTCG",
-    "name": "Amyverse PTCG Live Weekly #27 💛 Cash Prize!",
-    "date": "2026-12-23T19:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b2339890b0fde77631dfb59",
-    "players": 149,
-    "organizerId": 2679
-  },
-  {
     "game": "OP",
     "name": "[OP18] ChinoizeCup #153 WEDNESDAY",
     "date": "2026-12-23T19:00:00.000Z",
@@ -673,6 +835,15 @@
     "id": "6b226327d3a8bbad6366af72",
     "players": 76,
     "organizerId": 2339
+  },
+  {
+    "game": "PTCG",
+    "name": "Amyverse PTCG Live Weekly #27 💛 Cash Prize!",
+    "date": "2026-12-23T19:00:00.000Z",
+    "format": "STANDARD",
+    "id": "6b2339890b0fde77631dfb59",
+    "players": 149,
+    "organizerId": 2679
   },
   {
     "game": "POCKET",
@@ -855,15 +1026,6 @@
     "organizerId": 2471
   },
   {
-    "game": "POCKET",
-    "name": "Dark League Pop Up",
-    "date": "2026-12-22T15:00:00.000Z",
-    "format": null,
-    "id": "6b29eada5f0cd3586df60d9f",
-    "players": 52,
-    "organizerId": 2045
-  },
-  {
     "game": "PTCG",
     "name": "Double Trouble: $100 Deckbuilding Challenge",
     "date": "2026-12-22T15:00:00.000Z",
@@ -871,6 +1033,15 @@
     "id": "6b21646e0b0fde77631deb16",
     "players": 107,
     "organizerId": 2435
+  },
+  {
+    "game": "POCKET",
+    "name": "Dark League Pop Up",
+    "date": "2026-12-22T15:00:00.000Z",
+    "format": null,
+    "id": "6b29eada5f0cd3586df60d9f",
+    "players": 52,
+    "organizerId": 2045
   },
   {
     "game": "VGC",
@@ -963,24 +1134,6 @@
     "organizerId": 2513
   },
   {
-    "game": "POCKET",
-    "name": "OTS Pokemon TCG Pocket Arena Tournament",
-    "date": "2026-12-21T19:00:00.000Z",
-    "format": null,
-    "id": "6b28942a688eccc4e903ec3d",
-    "players": 82,
-    "organizerId": 30
-  },
-  {
-    "game": "OP",
-    "name": "[OP18] ChinoizeCup #151 MONDAY",
-    "date": "2026-12-21T19:00:00.000Z",
-    "format": null,
-    "id": "6b2262b10b0fde77631df216",
-    "players": 94,
-    "organizerId": 2339
-  },
-  {
     "game": "VGC",
     "name": "Amyverse VGC Champions Arena #24 ❤️ Cash Prize!",
     "date": "2026-12-21T19:00:00.000Z",
@@ -990,6 +1143,15 @@
     "organizerId": 2679
   },
   {
+    "game": "POCKET",
+    "name": "OTS Pokemon TCG Pocket Arena Tournament",
+    "date": "2026-12-21T19:00:00.000Z",
+    "format": null,
+    "id": "6b28942a688eccc4e903ec3d",
+    "players": 82,
+    "organizerId": 30
+  },
+  {
     "game": "PTCG",
     "name": "Pumpkaweekly",
     "date": "2026-12-21T19:00:00.000Z",
@@ -997,6 +1159,15 @@
     "id": "6b2831d4d5f70d6bd1a1d30a",
     "players": 117,
     "organizerId": 36
+  },
+  {
+    "game": "OP",
+    "name": "[OP18] ChinoizeCup #151 MONDAY",
+    "date": "2026-12-21T19:00:00.000Z",
+    "format": null,
+    "id": "6b2262b10b0fde77631df216",
+    "players": 94,
+    "organizerId": 2339
   },
   {
     "game": "VGC",
@@ -1269,15 +1440,6 @@
     "organizerId": 2593
   },
   {
-    "game": "VGC",
-    "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
-    "date": "2026-12-19T00:00:00.000Z",
-    "format": "CUSTOM",
-    "id": "6b1f5adad3a8bbad636694f2",
-    "players": 32,
-    "organizerId": 2830
-  },
-  {
     "game": "PTCG",
     "name": "Elite Four Fridays (100 Code Card Prizing!!)",
     "date": "2026-12-19T00:00:00.000Z",
@@ -1285,6 +1447,15 @@
     "id": "6b134d4aada8eea1c94d94b3",
     "players": 84,
     "organizerId": 2819
+  },
+  {
+    "game": "VGC",
+    "name": "Metal's Meteor Mash-Up #12 - TOP 4 GRAPHIC REG MD",
+    "date": "2026-12-19T00:00:00.000Z",
+    "format": "CUSTOM",
+    "id": "6b1f5adad3a8bbad636694f2",
+    "players": 32,
+    "organizerId": 2830
   },
   {
     "game": "VGC",
@@ -1690,113 +1861,5 @@
     "id": "6b2167220b0fde77631deb1e",
     "players": 159,
     "organizerId": 2227
-  },
-  {
-    "game": "VGC",
-    "name": "Tartan Takedown 47 - [Champions - Reg M-D]",
-    "date": "2026-12-15T20:00:00.000Z",
-    "format": "CUSTOM",
-    "id": "6b1fd5880b0fde77631ddbf9",
-    "players": 46,
-    "organizerId": 2398
-  },
-  {
-    "game": "PTCG",
-    "name": "👑CrownOfSpain 👑 #16 (Winner 10€ paypal)",
-    "date": "2026-12-15T19:15:00.000Z",
-    "format": "STANDARD",
-    "id": "6b213550d3a8bbad6366a4e5",
-    "players": 126,
-    "organizerId": 2698
-  },
-  {
-    "game": "OP",
-    "name": "[OP18] ChinoizeCup #149 TUESDAY",
-    "date": "2026-12-15T19:00:00.000Z",
-    "format": null,
-    "id": "6b194e3c10f9412be58b90f5",
-    "players": 82,
-    "organizerId": 2339
-  },
-  {
-    "game": "PTCG",
-    "name": "Team Corna Weekly December's #3",
-    "date": "2026-12-15T18:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b2112560b0fde77631de9d2",
-    "players": 91,
-    "organizerId": 2583
-  },
-  {
-    "game": "VGC",
-    "name": "Mons at Noon - #2 - $20 Prize!",
-    "date": "2026-12-15T18:00:00.000Z",
-    "format": "CUSTOM",
-    "id": "6b1eb65bd3a8bbad63668e30",
-    "players": 87,
-    "organizerId": 2349
-  },
-  {
-    "game": "VGC",
-    "name": "Shaymin's 300 Special-Shiny Regidrago Prize🎁",
-    "date": "2026-12-15T13:30:00.000Z",
-    "format": "CUSTOM",
-    "id": "6b1e86bc0b0fde77631dcec7",
-    "players": 33,
-    "organizerId": 2710
-  },
-  {
-    "game": "PTCG",
-    "name": "SEASAC League Challenge #3 (SEASON 7) [50 CODES]",
-    "date": "2026-12-15T11:30:00.000Z",
-    "format": "STANDARD",
-    "id": "6b1d5091d3a8bbad636680b0",
-    "players": 119,
-    "organizerId": 2623
-  },
-  {
-    "game": "PTCG",
-    "name": "CHALLENGE OF DOOM! THE IMPOSTER!",
-    "date": "2026-12-15T04:35:00.000Z",
-    "format": "STANDARD",
-    "id": "6b17891010f9412be58b8710",
-    "players": 128,
-    "organizerId": 349
-  },
-  {
-    "game": "PTCG",
-    "name": "🪎Vault Of Games | 🌙 NOT SO Midnight Madness #30",
-    "date": "2026-12-15T03:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b20804bd3a8bbad63669e89",
-    "players": 35,
-    "organizerId": 2226
-  },
-  {
-    "game": "PTCG",
-    "name": "🏛💫 Card Temple Weekly Battles #87",
-    "date": "2026-12-15T02:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b0de7b8ada8eea1c94d668a",
-    "players": 53,
-    "organizerId": 2152
-  },
-  {
-    "game": "PTCG",
-    "name": "Nightshades Monday Cup 10 (50 Codes)",
-    "date": "2026-12-15T01:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6aad84a3f127b1b52c27c300",
-    "players": 59,
-    "organizerId": 2579
-  },
-  {
-    "game": "PTCG",
-    "name": "E4MC Modern Mondays (100 Code Card Prizing!!)",
-    "date": "2026-12-15T00:00:00.000Z",
-    "format": "STANDARD",
-    "id": "6b134ab1e0b5cca158bc4034",
-    "players": 41,
-    "organizerId": 2819
   }
 ]
